@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local course materials and private artifacts
+/base_classes/
+/pa3-data/
+/pa3-data.zip
+/output/
+*.ipynb
+*.pdf
+*.zip
+.DS_Store

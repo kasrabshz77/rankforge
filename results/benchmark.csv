@@ -1,0 +1,7 @@
+model,train_ndcg,dev_ndcg
+Cosine-style scorer,0.835134,0.809712
+Linear regression,0.843992,0.827423
+Five-feature XGBoost,0.85611,0.832762
+BM25F,0.861454,0.844227
+BM25F + proximity,0.86211,0.84441
+Optimized ranker,0.8775723345297434,0.8497547129171171
